@@ -1,0 +1,20 @@
+{
+  "name": "agent-observatory",
+  "version": "1.0.0",
+  "description": "Spatial AI agent management interface — VR-ready observation platform",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server/index.js"
+  },
+  "dependencies": {
+    "three": "^0.158.0",
+    "tone": "^14.7.77",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

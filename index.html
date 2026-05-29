@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Observatory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #000;
+      overflow: hidden;
+      font-family: 'Share Tech Mono', monospace;
+      color: #c8e0ff;
+      user-select: none;
+    }
+
+    #canvas-container {
+      position: fixed;
+      inset: 0;
+    }
+
+    canvas {
+      display: block;
+      width: 100% !important;
+      height: 100% !important;
+    }
+
+    #VRButton {
+      position: fixed !important;
+      bottom: 24px !important;
+      left: 50% !important;
+      transform: translateX(-50%) !important;
+      z-index: 1000 !important;
+      font-family: 'Orbitron', sans-serif !important;
+      font-size: 11px !important;
+      letter-spacing: 2px !important;
+      background: rgba(0, 200, 255, 0.15) !important;
+      border: 1px solid rgba(0, 200, 255, 0.5) !important;
+      color: #00c8ff !important;
+      padding: 10px 24px !important;
+      border-radius: 4px !important;
+      cursor: pointer !important;
+      backdrop-filter: blur(8px) !important;
+    }
+
+    #VRButton:hover {
+      background: rgba(0, 200, 255, 0.3) !important;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-container"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
